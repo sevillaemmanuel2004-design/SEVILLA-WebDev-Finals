@@ -1,4 +1,4 @@
-To run the backend go to the /WebDev midterms/back, open gitbash and run the following:
+To run the backend go to the /WebDev/back, open gitbash and run the following:
 
 python -m venv venv
 source venv/Scripts/activate
