@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Sign up — Amielverse</title>
+<link rel="stylesheet" href="../src/css/style.css" />
+</head>
+<body>
+<header class="topbar">
+<a href="../index.html" class="logo">Amielverse</a>
+</header>
+
+
+<main class="card form-card">
+<h2>Create an account</h2>
+<form id="signupForm">
+<label>Username
+<input id="signupUsername" required />
+</label>
+<label>Display name
+<input id="signupDisplay" />
+</label>
+<label>Password
+<input id="signupPassword" type="password" required />
+</label>
+<div class="row">
+<button class="btn" type="submit">Sign up</button>
+<a class="btn ghost" href="login.html">Sign in</a>
+</div>
+</form>
+<p id="signupMsg" class="muted tiny">We store accounts only in your browser.</p>
+</main>
+
+
+<script src="../src/js/main.js"></script>
+
+<!-- Axios CDN -->
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+</body>
+</html>
